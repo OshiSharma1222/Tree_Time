@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Tree_Time",
+    "slug": "Tree_Time",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.treetime.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Tree Time uses the camera to aim at the tree while measuring its height."
+      }
+    },
+    "android": {
+      "package": "com.treetime.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Tree Time uses the camera to aim at the tree while measuring its height."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ad68f4cc-687a-4fb9-b8a8-ac7c1c7863d4"
+      }
+    }
+  }
+}
